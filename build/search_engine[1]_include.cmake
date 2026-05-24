@@ -1,0 +1,5 @@
+if(EXISTS "D:/Skillbox/search_engine/search_engine_1.0/build/search_engine[1]_tests.cmake")
+  include("D:/Skillbox/search_engine/search_engine_1.0/build/search_engine[1]_tests.cmake")
+else()
+  add_test(search_engine_NOT_BUILT search_engine_NOT_BUILT)
+endif()

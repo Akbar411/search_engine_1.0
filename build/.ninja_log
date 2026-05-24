@@ -1,0 +1,16 @@
+# ninja log v6
+10	1091	8013421664831292	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	1f8954a42c156c60
+14	1126	8013421664886488	CMakeFiles/search_engine.dir/src/InvertedIndex.cpp.obj	c076795a8f01ae0d
+8	2195	8013421664818602	_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj	5828fc7f3f9a9b45
+18	1253	8013421664912210	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj	bc6207ac07bcadee
+9	142	8013421887988249	lib/libgtestd.a	3e4050d7e3d9aa0
+6	5368	8013421664763851	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	c8203520e7c1f4a7
+11	99	8013421973460993	lib/libgmockd.a	8fb76b1d7ab18ef9
+13	81	8013421973460993	lib/libgtest_maind.a	532732f52e557b8a
+102	154	8013421974387745	lib/libgmock_maind.a	c381eeda3c4a1a40
+9	3108	8013424621451754	CMakeFiles/search_engine.dir/src/ConverterJSON.cpp.obj	85829f96a6471204
+6	749	8013425114063659	CMakeFiles/search_engine.dir/src/SearchServer.cpp.obj	5f40e1d0b2976060
+5	1113	8013425114063659	CMakeFiles/search_engine.dir/main.cpp.obj	ad0780737410f94e
+1113	1653	8013425130519943	search_engine.exe	a16e8537024a148d
+1113	1653	8013425130519943	search_engine[1]_tests.cmake	a16e8537024a148d
+1113	1653	8013425130519943	D:/Skillbox/search_engine/search_engine_1.0/build/search_engine[1]_tests.cmake	a16e8537024a148d
