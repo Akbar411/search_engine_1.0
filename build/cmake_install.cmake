@@ -1,8 +1,8 @@
-# Install script for directory: D:/Skillbox/search_engine/search_engine_1.0
+# Install script for directory: D:/Skillbox/search_engine/search_engine_1.0/src
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "C:/Program Files (x86)/search_engine")
+  set(CMAKE_INSTALL_PREFIX "C:/Program Files (x86)/search_engine_app")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 

@@ -1,49 +1,61 @@
 [
 {
   "directory": "D:/Skillbox/search_engine/search_engine_1.0/build",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/Skillbox/search_engine/search_engine_1.0/include -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest/include -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest -g -std=gnu++17 -o CMakeFiles\\search_engine.dir\\main.cpp.obj -c D:\\Skillbox\\search_engine\\search_engine_1.0\\main.cpp",
-  "file": "D:\\Skillbox\\search_engine\\search_engine_1.0\\main.cpp",
-  "output": "CMakeFiles\\search_engine.dir\\main.cpp.obj"
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/Skillbox/search_engine/search_engine_1.0/src/../include -g -o CMakeFiles\\engine_backend.dir\\converter.cpp.obj -c D:\\Skillbox\\search_engine\\search_engine_1.0\\src\\converter.cpp",
+  "file": "D:\\Skillbox\\search_engine\\search_engine_1.0\\src\\converter.cpp",
+  "output": "CMakeFiles\\engine_backend.dir\\converter.cpp.obj"
 },
 {
   "directory": "D:/Skillbox/search_engine/search_engine_1.0/build",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/Skillbox/search_engine/search_engine_1.0/include -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest/include -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest -g -std=gnu++17 -o CMakeFiles\\search_engine.dir\\src\\ConverterJSON.cpp.obj -c D:\\Skillbox\\search_engine\\search_engine_1.0\\src\\ConverterJSON.cpp",
-  "file": "D:\\Skillbox\\search_engine\\search_engine_1.0\\src\\ConverterJSON.cpp",
-  "output": "CMakeFiles\\search_engine.dir\\src\\ConverterJSON.cpp.obj"
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/Skillbox/search_engine/search_engine_1.0/src/../include -g -o CMakeFiles\\engine_backend.dir\\inverted_index.cpp.obj -c D:\\Skillbox\\search_engine\\search_engine_1.0\\src\\inverted_index.cpp",
+  "file": "D:\\Skillbox\\search_engine\\search_engine_1.0\\src\\inverted_index.cpp",
+  "output": "CMakeFiles\\engine_backend.dir\\inverted_index.cpp.obj"
 },
 {
   "directory": "D:/Skillbox/search_engine/search_engine_1.0/build",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/Skillbox/search_engine/search_engine_1.0/include -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest/include -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest -g -std=gnu++17 -o CMakeFiles\\search_engine.dir\\src\\InvertedIndex.cpp.obj -c D:\\Skillbox\\search_engine\\search_engine_1.0\\src\\InvertedIndex.cpp",
-  "file": "D:\\Skillbox\\search_engine\\search_engine_1.0\\src\\InvertedIndex.cpp",
-  "output": "CMakeFiles\\search_engine.dir\\src\\InvertedIndex.cpp.obj"
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/Skillbox/search_engine/search_engine_1.0/src/../include -g -o CMakeFiles\\engine_backend.dir\\server.cpp.obj -c D:\\Skillbox\\search_engine\\search_engine_1.0\\src\\server.cpp",
+  "file": "D:\\Skillbox\\search_engine\\search_engine_1.0\\src\\server.cpp",
+  "output": "CMakeFiles\\engine_backend.dir\\server.cpp.obj"
 },
 {
   "directory": "D:/Skillbox/search_engine/search_engine_1.0/build",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/Skillbox/search_engine/search_engine_1.0/include -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest/include -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest -g -std=gnu++17 -o CMakeFiles\\search_engine.dir\\src\\SearchServer.cpp.obj -c D:\\Skillbox\\search_engine\\search_engine_1.0\\src\\SearchServer.cpp",
-  "file": "D:\\Skillbox\\search_engine\\search_engine_1.0\\src\\SearchServer.cpp",
-  "output": "CMakeFiles\\search_engine.dir\\src\\SearchServer.cpp.obj"
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/Skillbox/search_engine/search_engine_1.0/src/../include -g -o CMakeFiles\\search_engine_app.dir\\main.cpp.obj -c D:\\Skillbox\\search_engine\\search_engine_1.0\\src\\main.cpp",
+  "file": "D:\\Skillbox\\search_engine\\search_engine_1.0\\src\\main.cpp",
+  "output": "CMakeFiles\\search_engine_app.dir\\main.cpp.obj"
 },
 {
   "directory": "D:/Skillbox/search_engine/search_engine_1.0/build",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googlemock/include -ID:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googlemock -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest/include -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o _deps\\googletest-build\\googlemock\\CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj -c D:\\Skillbox\\search_engine\\search_engine_1.0\\build\\_deps\\googletest-src\\googlemock\\src\\gmock-all.cc",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/Skillbox/search_engine/search_engine_1.0/src/../include -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest/include -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest -g -o CMakeFiles\\search_engine_tests.dir\\D_\\Skillbox\\search_engine\\search_engine_1.0\\tests\\index_tests.cpp.obj -c D:\\Skillbox\\search_engine\\search_engine_1.0\\tests\\index_tests.cpp",
+  "file": "D:\\Skillbox\\search_engine\\search_engine_1.0\\tests\\index_tests.cpp",
+  "output": "CMakeFiles\\search_engine_tests.dir\\D_\\Skillbox\\search_engine\\search_engine_1.0\\tests\\index_tests.cpp.obj"
+},
+{
+  "directory": "D:/Skillbox/search_engine/search_engine_1.0/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/Skillbox/search_engine/search_engine_1.0/src/../include -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest/include -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest -g -o CMakeFiles\\search_engine_tests.dir\\D_\\Skillbox\\search_engine\\search_engine_1.0\\tests\\server_tests.cpp.obj -c D:\\Skillbox\\search_engine\\search_engine_1.0\\tests\\server_tests.cpp",
+  "file": "D:\\Skillbox\\search_engine\\search_engine_1.0\\tests\\server_tests.cpp",
+  "output": "CMakeFiles\\search_engine_tests.dir\\D_\\Skillbox\\search_engine\\search_engine_1.0\\tests\\server_tests.cpp.obj"
+},
+{
+  "directory": "D:/Skillbox/search_engine/search_engine_1.0/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googlemock/include -ID:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googlemock -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest/include -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest -g -Wall -Wshadow -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o _deps\\googletest-build\\googlemock\\CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj -c D:\\Skillbox\\search_engine\\search_engine_1.0\\build\\_deps\\googletest-src\\googlemock\\src\\gmock-all.cc",
   "file": "D:\\Skillbox\\search_engine\\search_engine_1.0\\build\\_deps\\googletest-src\\googlemock\\src\\gmock-all.cc",
   "output": "_deps\\googletest-build\\googlemock\\CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj"
 },
 {
   "directory": "D:/Skillbox/search_engine/search_engine_1.0/build",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googlemock/include -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googlemock -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest/include -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o _deps\\googletest-build\\googlemock\\CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj -c D:\\Skillbox\\search_engine\\search_engine_1.0\\build\\_deps\\googletest-src\\googlemock\\src\\gmock_main.cc",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googlemock/include -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googlemock -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest/include -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest -g -Wall -Wshadow -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o _deps\\googletest-build\\googlemock\\CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj -c D:\\Skillbox\\search_engine\\search_engine_1.0\\build\\_deps\\googletest-src\\googlemock\\src\\gmock_main.cc",
   "file": "D:\\Skillbox\\search_engine\\search_engine_1.0\\build\\_deps\\googletest-src\\googlemock\\src\\gmock_main.cc",
   "output": "_deps\\googletest-build\\googlemock\\CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj"
 },
 {
   "directory": "D:/Skillbox/search_engine/search_engine_1.0/build",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest/include -ID:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o _deps\\googletest-build\\googletest\\CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj -c D:\\Skillbox\\search_engine\\search_engine_1.0\\build\\_deps\\googletest-src\\googletest\\src\\gtest-all.cc",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest/include -ID:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest -g -Wall -Wshadow -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o _deps\\googletest-build\\googletest\\CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj -c D:\\Skillbox\\search_engine\\search_engine_1.0\\build\\_deps\\googletest-src\\googletest\\src\\gtest-all.cc",
   "file": "D:\\Skillbox\\search_engine\\search_engine_1.0\\build\\_deps\\googletest-src\\googletest\\src\\gtest-all.cc",
   "output": "_deps\\googletest-build\\googletest\\CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj"
 },
 {
   "directory": "D:/Skillbox/search_engine/search_engine_1.0/build",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest/include -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o _deps\\googletest-build\\googletest\\CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj -c D:\\Skillbox\\search_engine\\search_engine_1.0\\build\\_deps\\googletest-src\\googletest\\src\\gtest_main.cc",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest/include -isystem D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src/googletest -g -Wall -Wshadow -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o _deps\\googletest-build\\googletest\\CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj -c D:\\Skillbox\\search_engine\\search_engine_1.0\\build\\_deps\\googletest-src\\googletest\\src\\gtest_main.cc",
   "file": "D:\\Skillbox\\search_engine\\search_engine_1.0\\build\\_deps\\googletest-src\\googletest\\src\\gtest_main.cc",
   "output": "_deps\\googletest-build\\googletest\\CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj"
 }

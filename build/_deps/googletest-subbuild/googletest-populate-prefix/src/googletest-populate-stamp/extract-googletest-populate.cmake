@@ -5,7 +5,7 @@ cmake_minimum_required(VERSION ${CMAKE_VERSION}) # this file comes with cmake
 
 # Make file names absolute:
 #
-get_filename_component(filename "D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/609281088cfefc76f9d0ce82e1ff6c30cc3591e5.zip" ABSOLUTE)
+get_filename_component(filename "D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/release-1.12.1.zip" ABSOLUTE)
 get_filename_component(directory "D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-src" ABSOLUTE)
 
 message(VERBOSE "extracting...

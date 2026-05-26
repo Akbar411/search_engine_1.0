@@ -22,14 +22,14 @@ function(check_file_hash has_hash hash_is_good)
   set("${has_hash}" TRUE PARENT_SCOPE)
 
   message(VERBOSE "verifying file...
-       file='D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/609281088cfefc76f9d0ce82e1ff6c30cc3591e5.zip'")
+       file='D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/release-1.12.1.zip'")
 
-  file("" "D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/609281088cfefc76f9d0ce82e1ff6c30cc3591e5.zip" actual_value)
+  file("" "D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/release-1.12.1.zip" actual_value)
 
   if(NOT "${actual_value}" STREQUAL "")
     set("${hash_is_good}" FALSE PARENT_SCOPE)
     message(VERBOSE " hash of
-    D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/609281088cfefc76f9d0ce82e1ff6c30cc3591e5.zip
+    D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/release-1.12.1.zip
   does not match expected value
     expected: ''
       actual: '${actual_value}'")
@@ -71,32 +71,32 @@ function(sleep_before_download attempt)
   execute_process(COMMAND "${CMAKE_COMMAND}" -E sleep "${sleep_seconds}")
 endfunction()
 
-if(EXISTS "D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/609281088cfefc76f9d0ce82e1ff6c30cc3591e5.zip")
+if(EXISTS "D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/release-1.12.1.zip")
   check_file_hash(has_hash hash_is_good)
   if(has_hash)
     if(hash_is_good)
       message(VERBOSE "File already exists and hash match (skip download):
-  file='D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/609281088cfefc76f9d0ce82e1ff6c30cc3591e5.zip'
+  file='D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/release-1.12.1.zip'
   =''"
       )
       return()
     else()
       message(VERBOSE "File already exists but hash mismatch. Removing...")
-      file(REMOVE "D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/609281088cfefc76f9d0ce82e1ff6c30cc3591e5.zip")
+      file(REMOVE "D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/release-1.12.1.zip")
     endif()
   else()
     message(VERBOSE "File already exists but no hash specified (use URL_HASH):
-  file='D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/609281088cfefc76f9d0ce82e1ff6c30cc3591e5.zip'
+  file='D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/release-1.12.1.zip'
 Old file will be removed and new file downloaded from URL."
     )
-    file(REMOVE "D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/609281088cfefc76f9d0ce82e1ff6c30cc3591e5.zip")
+    file(REMOVE "D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/release-1.12.1.zip")
   endif()
 endif()
 
 set(retry_number 5)
 
 message(VERBOSE "Downloading...
-   dst='D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/609281088cfefc76f9d0ce82e1ff6c30cc3591e5.zip'
+   dst='D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/release-1.12.1.zip'
    timeout='none'
    inactivity timeout='none'"
 )
@@ -107,7 +107,7 @@ foreach(i RANGE ${retry_number})
   if(status_code IN_LIST download_retry_codes)
     sleep_before_download(${i})
   endif()
-  foreach(url IN ITEMS [====[https://github.com/google/googletest/archive/609281088cfefc76f9d0ce82e1ff6c30cc3591e5.zip]====])
+  foreach(url IN ITEMS [====[https://github.com/google/googletest/archive/refs/tags/release-1.12.1.zip]====])
     if(NOT url IN_LIST skip_url_list)
       message(VERBOSE "Using src='${url}'")
 
@@ -119,7 +119,7 @@ foreach(i RANGE ${retry_number})
 
       file(
         DOWNLOAD
-        "${url}" "D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/609281088cfefc76f9d0ce82e1ff6c30cc3591e5.zip"
+        "${url}" "D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/release-1.12.1.zip"
         SHOW_PROGRESS
         # no TIMEOUT
         # no INACTIVITY_TIMEOUT
@@ -136,7 +136,7 @@ foreach(i RANGE ${retry_number})
         check_file_hash(has_hash hash_is_good)
         if(has_hash AND NOT hash_is_good)
           message(VERBOSE "Hash mismatch, removing...")
-          file(REMOVE "D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/609281088cfefc76f9d0ce82e1ff6c30cc3591e5.zip")
+          file(REMOVE "D:/Skillbox/search_engine/search_engine_1.0/build/_deps/googletest-subbuild/googletest-populate-prefix/src/release-1.12.1.zip")
         else()
           message(VERBOSE "Downloading... done")
           return()

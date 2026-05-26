@@ -1,0 +1,12 @@
+{
+    "config": {
+        "name": "SkillboxSearchEngine",
+        "version": "1.0",
+        "max_responses": 5
+    },
+    "files": [
+        "file001.txt",
+        "file002.txt",
+        "file003.txt"
+    ]
+}
